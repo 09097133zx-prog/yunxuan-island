@@ -8,7 +8,10 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preload" as="image" href="assets/a0.webp" imagesrcset="assets/a1.webp 1600w, assets/a0.webp 3200w" imagesizes="100vw" fetchpriority="high" />
+<!-- 首屏三图预加载：封面/地图/敏桑，响应式选图，不懒加载 -->
+<link rel="preload" as="image" href="assets/a0.webp" imagesrcset="assets/a1.webp 800w, assets/a2.webp 1280w, assets/a0.webp 1600w, assets/a3.webp 2048w, assets/a4.webp 2560w, assets/a5.webp 3200w" imagesizes="(max-width:680px) 145vw, 100vw" fetchpriority="high" />
+<link rel="preload" as="image" href="assets/a6.webp" imagesrcset="assets/a7.webp 800w, assets/a6.webp 1280w, assets/a8.webp 1600w, assets/a9.webp 2048w, assets/a10.webp 2816w" imagesizes="(max-width:680px) 135vw, (max-width:1020px) 100vw, 976px" fetchpriority="high" />
+<link rel="preload" as="image" href="assets/a11.webp" imagesrcset="assets/a11.webp 384w, assets/a12.webp 768w, assets/a13.webp 1152w" imagesizes="(max-width:680px) 104px, 132px" fetchpriority="high" />
 <title>云轩岛 · 快乐充电站</title>
 <!-- 标题字体异步加载、不挡首屏；正文用系统字体（苹方/雅黑/思源）。外链字体样式表同步加载时，一旦网络不通会长时间白屏，故不再同步引入。 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/dyh@3.0.0/dist/SmileySans-Oblique/result.css" media="print" onload="this.media='all'" />
@@ -3467,7 +3470,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
 </div>
 
 <section class="banner" aria-label="云轩岛横幅">
-  <img class="banner-photo" src="assets/a0.webp" srcset="assets/a1.webp 1600w, assets/a0.webp 3200w" sizes="100vw" width="3200" height="1360" fetchpriority="high" decoding="async" alt="古风原创全景插画：左下敏桑提灯执扇立于临水石阶旁，小舟停泊、桃花枝前景、临水轩窗与层叠远山；右侧青绿山水间亭台楼阁、瀑布、石拱桥与松柏桃花，江面云带连接左右" />
+  <img class="banner-photo" src="assets/a0.webp" srcset="assets/a1.webp 800w, assets/a2.webp 1280w, assets/a0.webp 1600w, assets/a3.webp 2048w, assets/a4.webp 2560w, assets/a5.webp 3200w" sizes="(max-width:680px) 145vw, 100vw" width="3200" height="1360" loading="eager" fetchpriority="high" decoding="async" alt="古风原创全景插画：左下敏桑提灯执扇立于临水石阶旁，小舟停泊、桃花枝前景、临水轩窗与层叠远山；右侧青绿山水间亭台楼阁、瀑布、石拱桥与松柏桃花，江面云带连接左右" />
   <div class="danmu-layer" id="bannerDanmu" aria-hidden="true"></div>
   <button type="button" class="poem-toggle" id="poemToggle" aria-pressed="true">诗意漂浮：开</button>
   <div class="banner-copy">
@@ -3502,7 +3505,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
     </span>
   </div>
   <div class="isl-map" id="islMapBox">
-    <img src="assets/a2.webp" srcset="assets/a3.webp 1408w, assets/a2.webp 2816w" sizes="(max-width:1600px) 100vw, 1536px" width="2816" height="1584" loading="lazy" decoding="async" alt="古风岛屿地图原创插画：山上训练营、藏书楼、观星塔、水车工坊、灯会游乐场、桃花茶寮与目标古树" />
+    <img src="assets/a6.webp" srcset="assets/a7.webp 800w, assets/a6.webp 1280w, assets/a8.webp 1600w, assets/a9.webp 2048w, assets/a10.webp 2816w" sizes="(max-width:680px) 135vw, (max-width:1020px) 100vw, 976px" width="2816" height="1584" loading="eager" fetchpriority="high" decoding="async" alt="古风岛屿地图原创插画：山上训练营、藏书楼、观星塔、水车工坊、灯会游乐场、桃花茶寮与目标古树" />
     <div class="isl-tint" aria-hidden="true"></div>
     <div class="isl-stars" id="islStars" aria-hidden="true"></div>
     <div class="isl-particles" id="islParticles" aria-hidden="true"></div>
@@ -3762,7 +3765,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
   </section>
 
   <section class="camp" id="skillCamp" aria-label="技能训练营与周计划">
-    <div class="sec-visual"><img src="assets/a4.webp" srcset="assets/a5.webp 1192w, assets/a4.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="山间训练营原创插画：木屋道场、吊桥与晨雾" loading="lazy" decoding="async" /><div class="sv-copy"><b>山间训练营</b><span>六条技能路线在晨雾里开练：一关一关解锁，练完就能用在工作里。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a14.webp" srcset="assets/a15.webp 1192w, assets/a14.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="山间训练营原创插画：木屋道场、吊桥与晨雾" loading="lazy" decoding="async" /><div class="sv-copy"><b>山间训练营</b><span>六条技能路线在晨雾里开练：一关一关解锁，练完就能用在工作里。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="camp-head">
       <h2>技能训练营</h2>
       <p>六条路线、每条 6 关，从入门到实战逐关解锁；每关有步骤、练习任务和自测题，过关进度保存在本机</p>
@@ -4133,7 +4136,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
   </section>
 
   <section class="fun" id="funSec" aria-label="快乐补给站：动漫、AI短剧、小说与有趣卡片">
-    <div class="sec-visual"><img src="assets/a6.webp" srcset="assets/a7.webp 1192w, assets/a6.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="雨夜书咖原创插画：书架、暖灯与窗外城市灯火" loading="lazy" decoding="async" /><div class="sv-copy"><b>雨夜书咖 · 快乐补给站</b><span>追番、短剧、小说和漫画都在这里。封面为原创氛围插画，不是原作剧照。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a16.webp" srcset="assets/a17.webp 1192w, assets/a16.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="雨夜书咖原创插画：书架、暖灯与窗外城市灯火" loading="lazy" decoding="async" /><div class="sv-copy"><b>雨夜书咖 · 快乐补给站</b><span>追番、短剧、小说和漫画都在这里。封面为原创氛围插画，不是原作剧照。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="fun-head">
       <h2>快乐补给站</h2>
       <p>学累了就来这儿充个电：追番、看短剧、读小说、翻漫画，或者刷 3 分钟有趣卡片就收工</p>
@@ -4264,7 +4267,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
   </section>
 
   <section class="play" id="playSec" aria-label="互动游乐场：每日扭蛋、互动小说与弹幕小游戏">
-    <div class="sec-visual"><img src="assets/a8.webp" srcset="assets/a9.webp 1192w, assets/a8.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="黄昏游乐场原创插画：摩天轮、旋转木马与扭蛋机" loading="lazy" decoding="async" /><div class="sv-copy"><b>黄昏游乐场</b><span>扭蛋、互动小说、接弹幕：每天来玩一小会儿。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a18.webp" srcset="assets/a19.webp 1192w, assets/a18.webp 2384w" sizes="(max-width:1600px) 100vw, 1536px" width="2384" height="1784" alt="黄昏游乐场原创插画：摩天轮、旋转木马与扭蛋机" loading="lazy" decoding="async" /><div class="sv-copy"><b>黄昏游乐场</b><span>扭蛋、互动小说、接弹幕：每天来玩一小会儿。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="fun-head">
       <h2>互动游乐场</h2>
       <p>不只是看，还能玩：每天扭一颗蛋、替敏桑做选择决定结局、接住满天弹幕刷最高分</p>
@@ -4886,7 +4889,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
 
 <!-- ===== 专注小屋 ===== -->
 <div class="cabin" id="cabin" hidden role="dialog" aria-modal="true" aria-label="专注小屋">
-  <img class="cabin-bg" src="assets/a10.webp" srcset="assets/a11.webp 1408w, assets/a10.webp 2816w" sizes="100vw" width="2816" height="1584" alt="" loading="lazy" decoding="async" />
+  <img class="cabin-bg" src="assets/a20.webp" srcset="assets/a21.webp 1408w, assets/a20.webp 2816w" sizes="100vw" width="2816" height="1584" alt="" loading="lazy" decoding="async" />
   <div class="cabin-shade" aria-hidden="true"></div>
   <button type="button" class="cabin-close" id="cabinClose">离开小屋 ✕</button>
   <div class="cabin-ui">
@@ -5609,7 +5612,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
   /* 引路人敏桑：透明底全身人物，提灯执扇直接站在场景中（无画框） */
   function bannerCharSVG(){
     return '<span class="minsang-figure"><span class="ms-shadow" aria-hidden="true"></span>'
-      + '<img class="ms-img" src="assets/a12.webp" srcset="assets/a13.webp 384w, assets/a12.webp 768w, assets/a14.webp 1152w" sizes="(max-width:680px) 104px, 132px" width="1152" height="2304" decoding="async" alt="引路人敏桑全身：青绿交领汉服金线云纹、桃花玉簪、提着暖灯执着桃花扇，站在场景中" />'
+      + '<img class="ms-img" src="assets/a11.webp" srcset="assets/a11.webp 384w, assets/a12.webp 768w, assets/a13.webp 1152w" sizes="(max-width:680px) 104px, 132px" width="1152" height="2304" loading="eager" fetchpriority="high" decoding="async" alt="引路人敏桑全身：青绿交领汉服金线云纹、桃花玉簪、提着暖灯执着桃花扇，站在场景中" />'
       + '<span class="ms-glow" aria-hidden="true"></span></span>';
   }
 
@@ -13758,7 +13761,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
         finish();
       };
       img.onerror = finish;
-      img.src = "assets/a14.webp";
+      img.src = "assets/a13.webp";
     }
     document.querySelectorAll(".js-daily-report").forEach(function(b){
       b.addEventListener("click", makeReport);
@@ -13937,7 +13940,7 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
 })();
 </script>
 
-<script defer src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+<!-- 二维码库不在首屏加载，点生成时才按需拉取，避免与主页图片抢带宽 -->
 <script>
 (function(){
   "use strict";
@@ -14265,9 +14268,17 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
             URL.revokeObjectURL(url); };
           img.src=url; } }
       else if(pa==="qr"){ var txt=pv("qrText"); if(!txt){ out("qrOut","先填链接或文字。"); }
-        else if(window.QRCode&&QRCode.toCanvas){ var cv=document.createElement("canvas");
-          QRCode.toCanvas(cv,txt,{width:220},function(err){ $("qrOut").innerHTML=""; if(err) out("qrOut","生成失败，检查内容长度。"); else $("qrOut").appendChild(cv); }); }
-        else out("qrOut","二维码库未加载（网络原因），稍后重试或用替代工具。"); }
+        else{
+          var makeQR=function(){ var cv=document.createElement("canvas");
+            QRCode.toCanvas(cv,txt,{width:220},function(err){ $("qrOut").innerHTML=""; if(err) out("qrOut","生成失败，检查内容长度。"); else $("qrOut").appendChild(cv); }); };
+          if(window.QRCode&&QRCode.toCanvas) makeQR();
+          else{ out("qrOut","正在加载二维码库…");
+            var qs=document.createElement("script");
+            qs.src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js";
+            qs.onload=function(){ if(window.QRCode&&QRCode.toCanvas) makeQR(); else out("qrOut","二维码库未加载（网络原因），稍后重试或用替代工具。"); };
+            qs.onerror=function(){ out("qrOut","二维码库未加载（网络原因），稍后重试或用替代工具。"); };
+            document.head.appendChild(qs); }
+        } }
       else if(pa==="sensitive"){ var words=["最便宜","全网最低","第一","顶级","绝对","百分百","保本","稳赚","刷单","垫资","加微信","私聊","治愈","根治","无副作用","官方认证","清真认证"];
         var hit=words.filter(function(w){return pv("swText").indexOf(w)>=0;});
         out("swOut", hit.length? "<b>命中敏感/夸大词：</b>"+hit.join("、")+"。判断：删掉或改成可验证说法，认证类无证书不要写。最终以平台规则为准。"
@@ -16173,12 +16184,10 @@ body.save-data .danmu-layer,body.save-data .isl-particles,body.save-data .isl-st
     if(banner) io.observe(banner);
     if(map) io.observe(map);
   }
-  /* 图片兜底：缺失的懒加载/异步解码补上（封面高优先级图除外） */
+  /* 图片兜底：只补异步解码。主页图片（封面/地图/敏桑）一律 eager 不懒加载；
+     其余视图图片已在标记/模板里自带 loading="lazy"，不与首屏抢带宽，这里不再批量加懒加载。 */
   document.querySelectorAll("img").forEach(function(img){
     if(!img.getAttribute("decoding")) img.setAttribute("decoding","async");
-    if(!img.getAttribute("loading") && !img.classList.contains("banner-photo")
-       && img.getAttribute("fetchpriority") !== "high")
-      img.setAttribute("loading","lazy");
   });
   /* 外链标识：统一安全新窗口打开，标题标注外部链接 */
   document.querySelectorAll('a[href^="http"]').forEach(function(a){
