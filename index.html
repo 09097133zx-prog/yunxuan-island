@@ -23073,7 +23073,7 @@ blindRender();
     return em;
   }
   /* 本站AI·免密钥：走本站 Cloudflare Workers AI 后端，免填Key。
-     绝对地址保证预览/GitHub/Cloudflare 三处都连同一个后端；超时90秒。 */
+     绝对地址保证预览/GitHub/Cloudflare 三处都连同一个后端；超时25秒。 */
   var SITE_AI_URL = "https://yunxuan-island.pages.dev/api/ai";
   function askSiteAI(q){
     var hist = aiHistory.slice(-2).map(function(h){ return "问：" + h.q + "\n答：" + h.a.slice(0, 300); }).join("\n");
@@ -23084,7 +23084,7 @@ blindRender();
       method:"POST",
       headers:{"Content-Type":"application/json"},
       body:JSON.stringify(payload)
-    }, 90000).then(function(r){
+    }, 25000).then(function(r){
       return r.text().then(function(t){
         var j = null;
         try{ j = JSON.parse(t); }catch(e){}
@@ -23263,7 +23263,7 @@ blindRender();
     function showLoading(name){
       out.innerHTML = '<article class="aians"><div class="aians-q"><b>' + esc2(q) + '</b>'
         + '<span class="aians-tag">真AI · 免费优先</span></div>'
-        + '<p class="aians-loading"><span class="ai-spin" aria-hidden="true"></span>思考中…正在问' + esc2(name) + '，最长等约90秒，别关页面…'
+        + '<p class="aians-loading"><span class="ai-spin" aria-hidden="true"></span>思考中…正在问' + esc2(name) + '，通常几秒，别关页面…'
         + (fails.length ? '<br><small>已试：' + esc2(fails.join("；")) + '</small>' : '') + '</p></article>';
       out.hidden = false;
       out.scrollIntoView({behavior:"smooth", block:"nearest"});
