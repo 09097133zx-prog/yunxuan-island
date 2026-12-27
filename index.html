@@ -23,7 +23,6 @@
 <link rel="preload" as="image" href="assets/a4.webp" fetchpriority="high" />
 <link rel="preload" as="image" href="assets/a5.webp" fetchpriority="high" />
 <link rel="preload" as="image" href="assets/a6.webp" imagesrcset="assets/a4.webp 640w, assets/a7.webp 800w, assets/a8.webp 1280w, assets/a6.webp 1600w, assets/a9.webp 2048w, assets/a10.webp 2560w" imagesizes="100vw" fetchpriority="high" />
-<link rel="preload" as="image" href="assets/a11.webp" imagesrcset="assets/a5.webp 480w, assets/a12.webp 800w, assets/a11.webp 1280w, assets/a13.webp 1600w, assets/a14.webp 2048w" imagesizes="(max-width:680px) 100vw, (max-width:1020px) 100vw, 976px" fetchpriority="low" />
 <title>云轩岛 · 临水听晓</title>
 <!-- 标题字体异步加载、不挡首屏；正文用系统字体（苹方/雅黑/思源）。外链字体样式表同步加载时，一旦网络不通会长时间白屏，故不再同步引入。 -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/dyh@3.0.0/dist/SmileySans-Oblique/result.css" media="print" onload="this.media='all'" />
@@ -1841,7 +1840,7 @@
   .main-nav button:nth-child(10):hover{color:#fff;background:#352a4d;}
 
   /* 横幅：岛屿拼贴场景（无看板娘大图） */
-  .banner{height:368px;background:linear-gradient(115deg,#ffe3c2 0%,#ffd9e8 34%,#c9e7ff 68%,#d9f5e6 100%);border-bottom:3px solid var(--ink);}
+  .banner{height:368px;background-color:#cfe8dd;border-bottom:3px solid var(--ink);}
   .banner::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.75) 0 90px,transparent 92px),repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.16) 46px 48px);pointer-events:none;}
   .banner-copy{padding-top:102px;}
   .banner-copy h1{font-size:clamp(34px,4.8vw,56px);line-height:1.14;}
@@ -2114,7 +2113,7 @@
   .sky-switch{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;}
   .sky-switch button{border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;color:var(--ink-3);min-height:30px;}
   .sky-switch button.on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(34,64,90,.12);}
-  .isl-map{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(34,64,90,.16);box-shadow:0 24px 60px rgba(34,64,90,.22);background:#bfe3f2;}
+  .isl-map{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(34,64,90,.16);box-shadow:0 24px 60px rgba(34,64,90,.22);background-color:#bfe3f2;}
   .isl-map>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:filter 1.2s ease;}
   html[data-daypart="dawn"] .isl-map>img{filter:brightness(.94) saturate(1.05) hue-rotate(-6deg);}
   html[data-daypart="dusk"] .isl-map>img{filter:brightness(.82) saturate(1.18) hue-rotate(-12deg) contrast(1.03);}
@@ -2402,7 +2401,7 @@
   html[data-daypart="night"] .topbar:not(.scrolled) .brand-sub{color:rgba(247,241,227,.78);}
   /* 地图：宣纸双线框 + 墨色图钉，与封面同气 */
   .isl-head h2::before{background:linear-gradient(180deg,#2a7d7a,#c9a24d);}
-  .isl-map{border:1px solid rgba(34,51,58,.28);outline:6px solid var(--rice);outline-offset:-7px;border-radius:18px;box-shadow:0 24px 54px rgba(34,51,58,.20);background:#cfe0d8;}
+  .isl-map{border:1px solid rgba(34,51,58,.28);outline:6px solid var(--rice);outline-offset:-7px;border-radius:18px;box-shadow:0 24px 54px rgba(34,51,58,.20);background-color:#cfe0d8;}
   .isl-pin .pin-label{background:rgba(253,250,242,.95);border:1px solid rgba(34,51,58,.22);color:var(--ink-soft);border-radius:6px;box-shadow:0 6px 16px rgba(34,51,58,.22);}
   .isl-pin .pin-ico{border-radius:4px;}
   .isl-pin .pin-dot{border-color:var(--rice);}
@@ -5469,12 +5468,12 @@ html.force-layout *{content-visibility:visible!important}
 </div>
 
 <section class="banner" aria-label="云轩岛横幅">
-  <img class="banner-poster" src="assets/a6.webp" srcset="assets/a4.webp 640w, assets/a7.webp 800w, assets/a8.webp 1280w, assets/a6.webp 1600w, assets/a9.webp 2048w, assets/a10.webp 2560w" sizes="100vw" width="3200" height="1360" loading="eager" fetchpriority="high" decoding="async" alt="古风青绿山水全景：云雾层叠的远山、临水亭台楼阁与瀑布石桥、桃花枝与飞鸟，敏桑提灯坐在临水石阶旁，小舟漂在波光粼粼的江面上" />
+  <img class="banner-poster" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='assets/a11.jpg';" src="assets/a6.webp" srcset="assets/a4.webp 640w, assets/a7.webp 800w, assets/a8.webp 1280w, assets/a6.webp 1600w, assets/a9.webp 2048w, assets/a10.webp 2560w" sizes="100vw" width="3200" height="1360" loading="eager" fetchpriority="high" decoding="async" alt="古风青绿山水全景：云雾层叠的远山、临水亭台楼阁与瀑布石桥、桃花枝与飞鸟，敏桑提灯坐在临水石阶旁，小舟漂在波光粼粼的江面上" />
   <!-- 横幅视频：桌面 2560×800 超清、手机 1280×400（约 2.9MB，手机屏足够锐），
        按屏幕实际像素同步选源再加载，避免手机硬拉 7MB 大文件迟迟不动；
        海报先出垫底，视频渐进加载、开播后淡入 -->
   <video class="banner-video" id="heroVideo" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
-  <div class="banner-minsang" aria-hidden="true"><span class="minsang-figure"><span class="ms-glow"></span><img class="ms-img" src="assets/a15.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 72px, (max-width:860px) 88px, 104px" width="1152" height="2304" loading="eager" decoding="async" alt="" /><span class="ms-shadow"></span></span></div>
+  <div class="banner-minsang" aria-hidden="true"><span class="minsang-figure"><span class="ms-glow"></span><img class="ms-img" onerror="this.onerror=null;this.style.display='none';" src="assets/a12.webp" width="1152" height="2304" loading="eager" fetchpriority="low" decoding="async" alt="" /><span class="ms-shadow"></span></span></div>
   <div class="ms-sign banner-sign" id="bannerSign" tabindex="0" role="group" aria-label="引路人敏桑的小签：点签去对应功能，整组可拖动移动位置，方向键微调，双击复位">
     <span class="drag-grip" aria-hidden="true" title="拖动移动位置 · 双击复位"></span>
     <span class="ms-sign-name">敏桑 · 引路人</span>
@@ -5607,7 +5606,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
     </span>
   </div>
   <div class="isl-map" id="islMapBox">
-    <img src="assets/a11.webp" srcset="assets/a5.webp 480w, assets/a12.webp 800w, assets/a11.webp 1280w, assets/a13.webp 1600w, assets/a14.webp 2048w" sizes="(max-width:680px) 100vw, (max-width:1020px) 100vw, 976px" width="2816" height="1584" loading="eager" fetchpriority="high" decoding="async" alt="古风岛屿地图原创插画：山上训练营、藏书楼、观星塔、水车工坊、灯会游乐场、桃花茶寮与目标古树" />
+    <img onerror="this.onerror=null;this.removeAttribute('srcset');this.src='assets/a13.jpg';" src="assets/a14.webp" srcset="assets/a5.webp 480w, assets/a15.webp 800w, assets/a14.webp 1280w, assets/a16.webp 1600w, assets/a17.webp 2048w" sizes="(max-width:680px) 100vw, (max-width:1020px) 100vw, 976px" width="2816" height="1584" loading="eager" fetchpriority="high" decoding="async" alt="古风岛屿地图原创插画：山上训练营、藏书楼、观星塔、水车工坊、灯会游乐场、桃花茶寮与目标古树" />
     <div class="isl-tint" aria-hidden="true"></div>
     <div class="isl-stars" id="islStars" aria-hidden="true"></div>
     <div class="isl-particles" id="islParticles" aria-hidden="true"></div>
@@ -5621,7 +5620,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
     <button type="button" class="isl-pin" style="left:50%;top:47%;--pc:#3fb2e5" data-goto="homePanels" aria-label="去小镇广场看今日任务"><span class="pin-label"><span class="pin-ico">镇</span>小镇广场</span><span class="pin-stem"></span><span class="pin-dot"></span></button>
     <button type="button" class="isl-pin" style="left:27%;top:55%;--pc:#574b90" data-action="cabin" aria-label="打开专注小屋"><span class="pin-label"><span class="pin-ico">屋</span>竹林小屋 · 专注</span><span class="pin-stem"></span><span class="pin-dot"></span></button>
     <button type="button" class="isl-pin" style="left:55%;top:65%;--pc:#2bb673" data-goto="weeklySec" aria-label="去周报与目标树"><span class="pin-label"><span class="pin-ico">树</span>目标古树</span><span class="pin-stem"></span><span class="pin-dot"></span></button>
-    <div class="isl-walker say-l" id="islWalker" style="left:27%;top:26%" aria-hidden="true"><span class="walk-say" id="islSay">敏桑带你逛岛</span><div class="walk-bob" id="islWalkerArt"><span class="minsang-figure"><img class="ms-img" src="assets/a16.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div></div>
+    <div class="isl-walker say-l" id="islWalker" style="left:27%;top:26%" aria-hidden="true"><span class="walk-say" id="islSay">敏桑带你逛岛</span><div class="walk-bob" id="islWalkerArt"><span class="minsang-figure"><img class="ms-img" src="assets/a12.webp" srcset="assets/a12.webp 384w, assets/a18.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div></div>
     <div class="ms-sign map-sign" role="group" aria-label="敏桑带路小签：点签出发">
       <span class="ms-sign-name">敏桑带路</span>
       <div class="ms-tags">
@@ -5724,7 +5723,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="personal" id="personalSec" aria-label="根据个人习惯的引导">
-    <div class="sec-visual"><img class="growth-hero-img bridge" src="assets/a17.webp" srcset="assets/a18.webp 800w, assets/a17.webp 1280w, assets/a19.webp 1920w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2560" height="1024" alt="石桥撑伞原创插画：晨雾中撑伞旅人站在古石拱桥上，远山与临水楼阁" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>成长 · 一步一景</b><span>周报、目标树、挑战徽章与每日资讯都在这一区：记录长成什么样，一眼看清。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img class="growth-hero-img bridge" src="assets/a19.webp" data-full-src="assets/a20.webp" data-full-srcset="assets/a21.webp 800w, assets/a20.webp 1280w, assets/a22.webp 1920w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2560" height="1024" alt="石桥撑伞原创插画：晨雾中撑伞旅人站在古石拱桥上，远山与临水楼阁" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>成长 · 一步一景</b><span>周报、目标树、挑战徽章与每日资讯都在这一区：记录长成什么样，一眼看清。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="personal-head">
       <h2>为你推荐 · 下一步</h2>
       <p>全站只用一套推荐：今日心情、常看分区、未完成步骤和娱乐口味汇总在这里，先看什么、下一步做什么，一处看清。</p>
@@ -5733,7 +5732,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
     <div class="personal-grid">
       <div class="guide-card">
         <div class="guide-top">
-          <div class="guide-avatar" id="personalGuideArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a16.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
+          <div class="guide-avatar" id="personalGuideArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a12.webp" srcset="assets/a12.webp 384w, assets/a18.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
           <div class="guide-bubble" aria-live="polite">
             <b>敏桑说</b>
             <p id="personalBubble">我先看看你的岛上足迹，再给你排一条顺手的路线。</p>
@@ -5806,7 +5805,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   
   <!-- ===== 周报复盘 + 目标树 ===== -->
   <section class="tools-sec" id="globalTools" aria-label="全球精选：优秀视频平台、软件与开源项目">
-    <div class="sec-visual"><img src="assets/a20.webp" srcset="assets/a21.webp 1176w, assets/a22.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="地球夜景原创插画：从太空看地球、城市灯火与极光" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>环球工具站 · 全球精选</b><span>先分国内区与国外区，再按本站能用、一键打开、下载安装三档挑；每张卡标清用途与可达性。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a23.webp" data-full-src="assets/a24.webp" data-full-srcset="assets/a25.webp 800w, assets/a26.webp 1176w, assets/a24.webp 1280w, assets/a27.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="地球夜景原创插画：从太空看地球、城市灯火与极光" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>环球工具站 · 全球精选</b><span>先分国内区与国外区，再按本站能用、一键打开、下载安装三档挑；每张卡标清用途与可达性。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="tools-head">
       <h2>全球精选 · 国内区 / 国外区</h2>
       <p>划成两个区：国内区是哔哩哔哩、抖音、西瓜、快手等，打开快、中文无障碍；国外区是 YouTube、Vimeo、TED、Khan、freeCodeCamp、MIT OCW 及国外软件与开源项目，标注语言/字幕与国内可达性，需特殊网络的明说并给替代。每区再分三档：本站直接用/看、一键打开、下载安装；开源项目按效率、学习、创作、AI、生活隐私分组，每卡写清解决什么问题、协议、可达性、中文、上手难度和替代的付费软件。只放官方链接，不打包下载；可收藏、标记已装。</p>
@@ -5925,7 +5924,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="camp" id="skillCamp" aria-label="技能训练营与周计划">
-    <div class="sec-visual"><img src="assets/a23.webp" srcset="assets/a24.webp 1192w, assets/a25.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2384" height="1784" alt="山间训练营原创插画：木屋道场、吊桥与晨雾" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>山间训练营</b><span>六条技能路线在晨雾里开练：一关一关解锁，练完就能用在工作里。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a28.webp" data-full-src="assets/a29.webp" data-full-srcset="assets/a30.webp 800w, assets/a31.webp 1192w, assets/a29.webp 1280w, assets/a32.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2384" height="1784" alt="山间训练营原创插画：木屋道场、吊桥与晨雾" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>山间训练营</b><span>六条技能路线在晨雾里开练：一关一关解锁，练完就能用在工作里。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="camp-head">
       <h2>技能训练营</h2>
       <p>六条路线、每条 6 关，从入门到实战逐关解锁；每关有步骤、练习任务和自测题，过关进度保存在本机</p>
@@ -6092,11 +6091,11 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
     <div class="date-bar" data-checked="2026-12-26" data-valid="7"><span class="db-chip">核对日期 2026-12-26</span><span class="db-src">来源：每条标注日期、出处与信源分级；文中数字以来源原文为准</span><span class="db-state" role="status"></span></div>
     <div class="daily-grid">
       <div class="daily-card">
-        <span class="daily-art"><img src="assets/a26.webp" srcset="assets/a26.webp 590w, assets/a27.webp 880w, assets/a28.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="AI 新闻配图：原创科技感插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>AI 新闻 <span class="tag">12 月下旬</span></h3>
+        <span class="daily-art"><img src="assets/a33.webp" srcset="assets/a33.webp 590w, assets/a34.webp 880w, assets/a35.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="AI 新闻配图：原创科技感插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>AI 新闻 <span class="tag">12 月下旬</span></h3>
         <ul class="news-list" id="aiNews"></ul>
       </div>
       <div class="daily-card">
-        <span class="daily-art"><img src="assets/a29.webp" srcset="assets/a29.webp 590w, assets/a30.webp 880w, assets/a31.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="英语每日一句配图：原创书卷插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>英语每日一句 <span class="tag" id="quoteDate"></span></h3>
+        <span class="daily-art"><img src="assets/a36.webp" srcset="assets/a36.webp 590w, assets/a37.webp 880w, assets/a38.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="英语每日一句配图：原创书卷插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>英语每日一句 <span class="tag" id="quoteDate"></span></h3>
         <p class="quote-en" id="quoteEn"></p>
         <p class="quote-zh" id="quoteZh"></p>
         <p class="quote-by" id="quoteBy"></p>
@@ -6106,15 +6105,15 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
         </div>
       </div>
       <div class="daily-card">
-        <span class="daily-art"><img src="assets/a32.webp" srcset="assets/a32.webp 590w, assets/a33.webp 880w, assets/a34.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="赚钱机会雷达配图：原创市集插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>赚钱机会雷达 <span class="tag">规则变化</span></h3>
+        <span class="daily-art"><img src="assets/a39.webp" srcset="assets/a39.webp 590w, assets/a40.webp 880w, assets/a41.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="赚钱机会雷达配图：原创市集插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>赚钱机会雷达 <span class="tag">规则变化</span></h3>
         <ul class="news-list" id="moneyNews"></ul>
       </div>
       <div class="daily-card">
-        <span class="daily-art"><img src="assets/a35.webp" srcset="assets/a35.webp 590w, assets/a36.webp 880w, assets/a37.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="开阔眼界配图：原创远行插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>开阔眼界 · 今日一事 <span class="tag">12 月 26 日</span></h3>
+        <span class="daily-art"><img src="assets/a42.webp" srcset="assets/a42.webp 590w, assets/a43.webp 880w, assets/a44.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="开阔眼界配图：原创远行插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>开阔眼界 · 今日一事 <span class="tag">12 月 26 日</span></h3>
         <ul class="news-list" id="worldNews"></ul>
       </div>
       <div class="daily-card ent">
-        <span class="daily-art"><img src="assets/a38.webp" srcset="assets/a38.webp 590w, assets/a39.webp 880w, assets/a40.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="娱乐更新配图：原创夜市插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>娱乐更新 <span class="tag">新番 · 短剧 · 小说</span></h3>
+        <span class="daily-art"><img src="assets/a45.webp" srcset="assets/a45.webp 590w, assets/a46.webp 880w, assets/a47.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="娱乐更新配图：原创夜市插画" loading="lazy" fetchpriority="low" decoding="async" /></span><h3>娱乐更新 <span class="tag">新番 · 短剧 · 小说</span></h3>
         <ul class="ent-list" id="entNews"></ul>
       </div>
     </div>
@@ -6455,7 +6454,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="camp" id="challengeSec" aria-label="挑战活动与成就徽章墙" style="margin-top:38px;">
-    <div class="sec-visual"><img class="growth-hero-img bamboo" src="assets/a41.webp" srcset="assets/a42.webp 800w, assets/a41.webp 1280w, assets/a43.webp 1920w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2560" height="1024" alt="竹林剑客原创插画：晨光竹林石径旁，蓝灰长袍少年持剑而立" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>挑战之门 · 徽章墙</b><span>选一个挑战每天点一次完成，徽章一枚一枚点亮；断档降档不断线。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img class="growth-hero-img bamboo" src="assets/a48.webp" data-full-src="assets/a49.webp" data-full-srcset="assets/a50.webp 800w, assets/a49.webp 1280w, assets/a51.webp 1920w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2560" height="1024" alt="竹林剑客原创插画：晨光竹林石径旁，蓝灰长袍少年持剑而立" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>挑战之门 · 徽章墙</b><span>选一个挑战每天点一次完成，徽章一枚一枚点亮；断档降档不断线。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="camp-head">
       <h2>挑战活动</h2>
       <p>选一个挑战，每天完成一次就点「今日完成」，引路人陪你跑完全程；进度保存在本机</p>
@@ -6572,7 +6571,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="fun" id="funSec" aria-label="快乐补给站：动漫、AI短剧、小说与有趣卡片">
-    <div class="sec-visual"><img src="assets/a44.webp" srcset="assets/a45.webp 1192w, assets/a46.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2384" height="1784" alt="雨夜书咖原创插画：书架、暖灯与窗外城市灯火" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>雨夜书咖 · 快乐补给站</b><span>追番、短剧、小说和漫画都在这里。封面为原创氛围插画，不是原作剧照。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a52.webp" data-full-src="assets/a53.webp" data-full-srcset="assets/a54.webp 800w, assets/a55.webp 1192w, assets/a53.webp 1280w, assets/a56.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2384" height="1784" alt="雨夜书咖原创插画：书架、暖灯与窗外城市灯火" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>雨夜书咖 · 快乐补给站</b><span>追番、短剧、小说和漫画都在这里。封面为原创氛围插画，不是原作剧照。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="fun-head">
       <h2>快乐补给站</h2>
       <p>学累了就来这儿充个电：64 部动漫、32 部短剧、36 本小说、48 部漫画、64 张卡片，热血治愈悬疑搞笑甜宠奇幻日常逆袭全都有</p>
@@ -6729,7 +6728,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="play" id="playSec" aria-label="互动游乐场：每日扭蛋、互动小说与弹幕小游戏">
-    <div class="sec-visual"><img src="assets/a47.webp" srcset="assets/a48.webp 1176w, assets/a49.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="灯会夜市原创插画：红灯笼、摩天轮、旋转木马、扭蛋摊与河上石桥" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>灯会夜市 · 互动游乐场</b><span>华灯初上才开市：扭一颗蛋、读一章灯下小说、接一局满天弹幕。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a57.webp" data-full-src="assets/a58.webp" data-full-srcset="assets/a59.webp 800w, assets/a60.webp 1176w, assets/a58.webp 1280w, assets/a61.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="灯会夜市原创插画：红灯笼、摩天轮、旋转木马、扭蛋摊与河上石桥" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>灯会夜市 · 互动游乐场</b><span>华灯初上才开市：扭一颗蛋、读一章灯下小说、接一局满天弹幕。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="fun-head">
       <h2>互动游乐场 · 灯会夜市</h2>
       <p>岛上唯一入夜才开市的地方，三家摊位：扭蛋摊每日一抽、灯下书摊替敏桑做选择定结局、弹幕摊接住满天好词刷最高分。逛完一圈，再回去充电。</p>
@@ -6848,7 +6847,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   </section>
 
   <section class="tools-sec" id="moneyTools" aria-label="赚钱工具箱">
-    <div class="sec-visual"><img src="assets/a50.webp" srcset="assets/a51.webp 1176w, assets/a52.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="临街小店原创插画：黄昏老街、奶茶铺、招财猫与红灯笼" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>水车工坊 · 赚钱工具箱</b><span>先按零成本到大额投入分区挑机会，看方法与验证等级；测算、记账在后面慢慢算。</span></div><span class="sv-tag">原创插画</span></div>
+    <div class="sec-visual"><img src="assets/a62.webp" data-full-src="assets/a63.webp" data-full-srcset="assets/a64.webp 800w, assets/a65.webp 1176w, assets/a63.webp 1280w, assets/a66.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="临街小店原创插画：黄昏老街、奶茶铺、招财猫与红灯笼" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>水车工坊 · 赚钱工具箱</b><span>先按零成本到大额投入分区挑机会，看方法与验证等级；测算、记账在后面慢慢算。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="tools-head">
       <h2>赚钱工具箱</h2>
       <p>重要的先看：按零成本 / 小额 / 中额 / 大额投入分区挑机会，再看实操方法、AI 副业赛道和 28 种玩法的验证等级；选定之后，时薪回本测算、防骗核查、决策打分、实战日志与记账本都在后面。文中收费与成本为公开分享的常见区间（2026-12-26 核对），不是收益承诺</p>
@@ -7023,7 +7022,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
       </div>
     </div>
     <div class="tk-zone" id="tkZone" aria-label="跨境电商专区：马来西亚 TikTok Shop 实战">
-      <div class="sec-visual"><img src="assets/a53.webp" srcset="assets/a54.webp 1176w, assets/a55.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="跨境港口原创插画：帆船与集装箱货轮、落日海面与远山灯塔" loading="lazy" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>出海码头 · 跨境专区</b><span>全球平台全景、类目机会榜与马来 TK 百货实战：先验证需求，再谈库存。</span></div><span class="sv-tag">原创插画</span></div>
+      <div class="sec-visual"><img src="assets/a67.webp" data-full-src="assets/a68.webp" data-full-srcset="assets/a69.webp 800w, assets/a70.webp 1176w, assets/a68.webp 1280w, assets/a71.webp 1600w" sizes="(max-width:680px) 100vw, (max-width:1400px) 92vw, 1280px" width="2352" height="1008" alt="跨境港口原创插画：帆船与集装箱货轮、落日海面与远山灯塔" loading="eager" fetchpriority="low" decoding="async" /><div class="sv-copy"><b>出海码头 · 跨境专区</b><span>全球平台全景、类目机会榜与马来 TK 百货实战：先验证需求，再谈库存。</span></div><span class="sv-tag">原创插画</span></div>
     <div class="tk-head">
         <div>
           <span class="tk-kicker">跨境电商 · 全球全景</span>
@@ -7071,22 +7070,22 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
           <button type="button" class="cat-chip" data-cat-filter="lowgate">合规门槛低</button>
         </div>
         <div class="cat-grid" id="catGrid">
-<article class="cat-card base" data-cat-tags="content"><span class="cat-art"><img src="assets/a32.webp" srcset="assets/a32.webp 590w, assets/a33.webp 880w, assets/a34.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">1</span>百货（你的已有类目 · 对照）<span class="cat-tier mid">对照基准</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球与东南亚都是刚需大盘，家居日用复购稳；马来市场价格敏感、活动驱动明显。</dd></div><div><dt>毛利空间</dt><dd>中：靠组合装与自有仓时效拉开，不靠单品暴利；佣金+达人+广告后先算单均利润。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货中：同质化严重，退货多因尺寸/预期差，详情页写清规格可降。</dd></div><div><dt>合规门槛</dt><dd>低：避开禁售限售与认证宣称即可，食品接触类注意材质宣称。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 短视频演示 + Shopee 货架走量；打法是痛点演示、组合装提客单。</dd></div><div><dt>验证实验</dt><dd>已有货仓先跑 14 天计划：3 个钩子测点击加购，Day 7 无自然加购就换品。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content lowgate"><span class="cat-art"><img src="assets/a56.webp" srcset="assets/a56.webp 590w, assets/a57.webp 880w, assets/a58.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">2</span>家居厨房<span class="cat-tier ">优先验证</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球家居收纳、厨房小工具需求常青，东南亚租房与小户型人群增长快。</dd></div><div><dt>毛利空间</dt><dd>中高：轻小件运费占比低，演示型产品可溢价；重件大件慎入。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低中：功能直观、尺码问题少，破损是主要退货因。</dd></div><div><dt>合规门槛</dt><dd>低中：食品接触材质、电器类（插头电压/认证）分开看，小工具门槛低。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop / Shopee；前后对比、收纳改造类内容天然好拍。</dd></div><div><dt>验证实验</dt><dd>选 3 件能 3 秒演示的小工具各拍 3 条，7 天看商品点击与加购，胜者小单入仓。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content lowreturn"><span class="cat-art"><img src="assets/a59.webp" srcset="assets/a59.webp 590w, assets/a60.webp 880w, assets/a61.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">3</span>宠物用品<span class="cat-tier ">优先验证</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球宠物家庭持续增长，东南亚中产养宠升温，消耗品复购强。</dd></div><div><dt>毛利空间</dt><dd>中高：玩具、清洁、喂食配件溢价空间好；宠物食品毛利薄且合规重。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低：用品类退货少，食品适口性退货高。</dd></div><div><dt>合规门槛</dt><dd>中：用品低门槛；食品/保健类涉及进口与宣称限制，先避开。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 萌宠内容带货 + Shopee 复购；真实宠物出镜转化好。</dd></div><div><dt>验证实验</dt><dd>先上用品不碰食品：寄样给本地宠物达人测点击，7 天有加购再扩 SKU。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a62.webp" srcset="assets/a62.webp 590w, assets/a63.webp 880w, assets/a64.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">4</span>美妆个护<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球与东南亚都是内容电商第一大类，年轻女性消费力强、复购快。</dd></div><div><dt>毛利空间</dt><dd>高：品牌与功效溢价大，但达人佣金与广告也最贵，净毛利要算全。</dd></div><div><dt>竞争·退货</dt><dd>竞争极高、退货中高：过敏、色差、功效预期差是退货主因。</dd></div><div><dt>合规门槛</dt><dd>高：成分、功效宣称、清真认证、进口备案都要核，马来市场尤其严。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 达人分销为主；素颜实测、成分讲解型内容。</dd></div><div><dt>验证实验</dt><dd>只选有完整资质与授权的品牌小单测，佣金给足达人，7 天看退货咨询率再放大。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content lowreturn"><span class="cat-art"><img src="assets/a65.webp" srcset="assets/a65.webp 590w, assets/a66.webp 880w, assets/a67.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">5</span>运动户外<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球健身与户外人群扩大，东南亚跑步、骑行、露营热度上升。</dd></div><div><dt>毛利空间</dt><dd>中高：配件类（护具、水壶、收纳）轻小好运，服饰鞋类尺码退货拉低净利。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中：配件低，鞋服高。</dd></div><div><dt>合规门槛</dt><dd>低中：普通配件低门槛，宣称医疗/矫正功效要避开。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 场景演示 + Amazon 欧美配件；打法是实测对比。</dd></div><div><dt>验证实验</dt><dd>先测配件不测鞋服：3 个场景视频测加购，退货率超预期立即砍。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="lowgate"><span class="cat-art"><img src="assets/a68.webp" srcset="assets/a68.webp 590w, assets/a69.webp 880w, assets/a70.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">6</span>3C 配件<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球手机周边刚需，东南亚换机与配件消费活跃，更新换代快。</dd></div><div><dt>毛利空间</dt><dd>中：走量型，靠款式与套装组合；带电产品售后成本高。</dd></div><div><dt>竞争·退货</dt><dd>竞争极高、退货中：型号不兼容、质量问题是主因。</dd></div><div><dt>合规门槛</dt><dd>中：普通壳膜线低门槛；充电宝/电池类涉及运输与认证，慎入。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 货架 + TikTok Shop 演示；型号适配写清是关键。</dd></div><div><dt>验证实验</dt><dd>选 2 个热门机型配件小单测，7 天看退货原因分布，兼容问题多就停。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a38.webp" srcset="assets/a38.webp 590w, assets/a39.webp 880w, assets/a40.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">7</span>时尚配饰<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球快时尚配饰需求大，东南亚年轻人群爱尝鲜、客单低但频次高。</dd></div><div><dt>毛利空间</dt><dd>中高：轻小件、成本低、溢价靠款式；库存过季贬值快。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货中：色差与质感预期差为主。</dd></div><div><dt>合规门槛</dt><dd>低：避开仿大牌设计与侵权图案，其余门槛低。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 穿搭内容 + Shopee；上新速度就是竞争力。</dd></div><div><dt>验证实验</dt><dd>小批量多款测款，一周只留点击加购前 20% 款式，其余清仓不补。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="lowreturn lowgate"><span class="cat-art"><img src="assets/a71.webp" srcset="assets/a71.webp 590w, assets/a72.webp 880w, assets/a73.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">8</span>办公文具<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球学生与办公人群稳定，东南亚开学季与考试季有峰值；手账文具在年轻人群走红。</dd></div><div><dt>毛利空间</dt><dd>中：单价低靠组合与套装，设计款可溢价。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低：规格清楚基本不退。</dd></div><div><dt>合规门槛</dt><dd>低：普通文具门槛低，儿童用品注意安全宣称。</dd></div><div><dt>平台打法</dt><dd>Shopee / TikTok Shop 开箱与手账内容；套装化提客单。</dd></div><div><dt>验证实验</dt><dd>赶开学季前 3 周上架套装测款，看收藏与加购决定备货量。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="lowreturn"><span class="cat-art"><img src="assets/a29.webp" srcset="assets/a29.webp 590w, assets/a30.webp 880w, assets/a31.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">9</span>汽车用品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球车主基数大，马来西亚汽车保有率高，车载收纳、清洁、配件需求稳。</dd></div><div><dt>毛利空间</dt><dd>中高：功能型配件溢价好，客单高于普通百货。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低中：车型适配问题是主要退货因。</dd></div><div><dt>合规门槛</dt><dd>低中：普通配件低；涉及安全（座椅、灯光改装）与电子类要核法规。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 货架搜索 + TikTok Shop 实车演示。</dd></div><div><dt>验证实验</dt><dd>选通用型不挑车型的 3 件测，详情页标注适配范围，7 天看咨询问题再扩。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags=""><span class="cat-art"><img src="assets/a74.webp" srcset="assets/a74.webp 590w, assets/a75.webp 880w, assets/a76.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">10</span>母婴用品<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球母婴刚需、复购强，东南亚出生人口基数大；但信任门槛最高。</dd></div><div><dt>毛利空间</dt><dd>中高：品牌溢价大，白牌难建立信任。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中：安全顾虑导致的咨询与退货多。</dd></div><div><dt>合规门槛</dt><dd>高：奶粉、食品、贴身用品的进口、认证与宣称都严，平台审核重。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 品牌店为主；内容以真实宝妈测评建立信任。</dd></div><div><dt>验证实验</dt><dd>没有品牌授权与完整资质不要碰食品贴身类；先从非贴身用品小单验证。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a77.webp" srcset="assets/a77.webp 590w, assets/a78.webp 880w, assets/a79.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">11</span>节日礼品<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球节日节点明确：开斋节、圣诞、情人节、母亲节，东南亚开斋节是全年大促。</dd></div><div><dt>毛利空间</dt><dd>中高：礼盒组合溢价好，但过节即贬值，库存风险集中。</dd></div><div><dt>竞争·退货</dt><dd>竞争季节性爆发、退货低：时效延误是差评主因。</dd></div><div><dt>合规门槛</dt><dd>低中：食品礼盒涉及清真与保质期，普通礼品低门槛。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 节前内容种草 + Shopee 大促；提前 4–6 周布局。</dd></div><div><dt>验证实验</dt><dd>节前小单测款、节中只补已验证款，节后一周清仓止损，绝不压过季库存。</dd></div></dl></article>
-<article class="cat-card" data-cat-tags=""><span class="cat-art"><img src="assets/a80.webp" srcset="assets/a80.webp 590w, assets/a81.webp 880w, assets/a82.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">12</span>清真相关用品<span class="cat-tier low">谨慎测</span><i class="tk-grade a">A 官方框架</i></h5><dl><div><dt>需求</dt><dd>马来西亚与印尼穆斯林人口占比高，清真食品、个护、服饰（Hijab 等）需求真实且忠诚度高；全球清真市场持续扩大。</dd></div><div><dt>毛利空间</dt><dd>中高：认证背书带来溢价与复购，无认证只能做普通用品价。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低中：信任建立后复购稳。</dd></div><div><dt>合规门槛</dt><dd>高：宣称清真必须有有效认证（如 JAKIM 认可体系），无证宣称违规且伤信任。</dd></div><div><dt>平台打法</dt><dd>Shopee / TikTok Shop 本地化运营；内容尊重宗教习俗、马来语沟通。</dd></div><div><dt>验证实验</dt><dd>先核认证链条再选品：无认证只卖无宣称的普通用品，有认证再做清真专区小单测。</dd></div></dl></article>
-          <article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a83.webp" srcset="assets/a83.webp 590w, assets/a84.webp 880w, assets/a85.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">13</span>食品饮料<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球刚需复购强，东南亚零食饮料消费旺。</dd></div><div><dt>毛利空间</dt><dd>中：品牌与口味溢价，保质期损耗吃利润。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低，破损与临期是主因。</dd></div><div><dt>合规门槛</dt><dd>高：进口、清真、标签、保质期全要核。</dd></div><div><dt>平台打法</dt><dd>Shopee 复购 + TikTok 试吃内容。</dd></div><div><dt>验证实验</dt><dd>资质齐全才小单测，周转天数先算清。</dd></div></dl></article>
-          <article class="cat-card" data-cat-tags="lowreturn"><span class="cat-art"><img src="assets/a62.webp" srcset="assets/a62.webp 590w, assets/a63.webp 880w, assets/a64.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">14</span>健康器械<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>老龄化与健康意识推动，全球增长。</dd></div><div><dt>毛利空间</dt><dd>中高：功能溢价，售后成本高。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中，效果预期差为主。</dd></div><div><dt>合规门槛</dt><dd>高：医疗宣称与认证严，普通按摩放松类相对低。</dd></div><div><dt>平台打法</dt><dd>Amazon/Shopee 货架 + 实测内容。</dd></div><div><dt>验证实验</dt><dd>只碰无医疗宣称的放松类小单测。</dd></div></dl></article>
-          <article class="cat-card" data-cat-tags="lowgate"><span class="cat-art"><img src="assets/a56.webp" srcset="assets/a56.webp 590w, assets/a57.webp 880w, assets/a58.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">15</span>二手翻新品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球二手市场扩大，价格敏感人群增长。</dd></div><div><dt>毛利空间</dt><dd>中：靠验货与周转，不靠暴利。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中，成色描述要准。</dd></div><div><dt>合规门槛</dt><dd>低中：来源合法、非仿牌、电池运输注意。</dd></div><div><dt>平台打法</dt><dd>eBay/闲鱼/本地平台，验货报告提信任。</dd></div><div><dt>验证实验</dt><dd>单品类小批收，30 天周转线止损。</dd></div></dl></article>
-          <article class="cat-card" data-cat-tags="content lowreturn lowgate"><span class="cat-art"><img src="assets/a86.webp" srcset="assets/a86.webp 590w, assets/a87.webp 880w, assets/a88.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">16</span>数字虚拟品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>模板、素材、课程全球需求，零物流。</dd></div><div><dt>毛利空间</dt><dd>高：边际成本近零，靠流量与上新。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低，侵权是红线。</dd></div><div><dt>合规门槛</dt><dd>低：原创或授权素材，税务按平台规则。</dd></div><div><dt>平台打法</dt><dd>Gumroad/Etsy(核资格)+社媒引流。</dd></div><div><dt>验证实验</dt><dd>1 个产品+一周引流看加购。</dd></div></dl></article>
+<article class="cat-card base" data-cat-tags="content"><span class="cat-art"><img src="assets/a39.webp" srcset="assets/a39.webp 590w, assets/a40.webp 880w, assets/a41.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">1</span>百货（你的已有类目 · 对照）<span class="cat-tier mid">对照基准</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球与东南亚都是刚需大盘，家居日用复购稳；马来市场价格敏感、活动驱动明显。</dd></div><div><dt>毛利空间</dt><dd>中：靠组合装与自有仓时效拉开，不靠单品暴利；佣金+达人+广告后先算单均利润。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货中：同质化严重，退货多因尺寸/预期差，详情页写清规格可降。</dd></div><div><dt>合规门槛</dt><dd>低：避开禁售限售与认证宣称即可，食品接触类注意材质宣称。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 短视频演示 + Shopee 货架走量；打法是痛点演示、组合装提客单。</dd></div><div><dt>验证实验</dt><dd>已有货仓先跑 14 天计划：3 个钩子测点击加购，Day 7 无自然加购就换品。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content lowgate"><span class="cat-art"><img src="assets/a72.webp" srcset="assets/a72.webp 590w, assets/a73.webp 880w, assets/a74.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">2</span>家居厨房<span class="cat-tier ">优先验证</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球家居收纳、厨房小工具需求常青，东南亚租房与小户型人群增长快。</dd></div><div><dt>毛利空间</dt><dd>中高：轻小件运费占比低，演示型产品可溢价；重件大件慎入。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低中：功能直观、尺码问题少，破损是主要退货因。</dd></div><div><dt>合规门槛</dt><dd>低中：食品接触材质、电器类（插头电压/认证）分开看，小工具门槛低。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop / Shopee；前后对比、收纳改造类内容天然好拍。</dd></div><div><dt>验证实验</dt><dd>选 3 件能 3 秒演示的小工具各拍 3 条，7 天看商品点击与加购，胜者小单入仓。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content lowreturn"><span class="cat-art"><img src="assets/a75.webp" srcset="assets/a75.webp 590w, assets/a76.webp 880w, assets/a77.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">3</span>宠物用品<span class="cat-tier ">优先验证</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球宠物家庭持续增长，东南亚中产养宠升温，消耗品复购强。</dd></div><div><dt>毛利空间</dt><dd>中高：玩具、清洁、喂食配件溢价空间好；宠物食品毛利薄且合规重。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低：用品类退货少，食品适口性退货高。</dd></div><div><dt>合规门槛</dt><dd>中：用品低门槛；食品/保健类涉及进口与宣称限制，先避开。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 萌宠内容带货 + Shopee 复购；真实宠物出镜转化好。</dd></div><div><dt>验证实验</dt><dd>先上用品不碰食品：寄样给本地宠物达人测点击，7 天有加购再扩 SKU。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a78.webp" srcset="assets/a78.webp 590w, assets/a79.webp 880w, assets/a80.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">4</span>美妆个护<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球与东南亚都是内容电商第一大类，年轻女性消费力强、复购快。</dd></div><div><dt>毛利空间</dt><dd>高：品牌与功效溢价大，但达人佣金与广告也最贵，净毛利要算全。</dd></div><div><dt>竞争·退货</dt><dd>竞争极高、退货中高：过敏、色差、功效预期差是退货主因。</dd></div><div><dt>合规门槛</dt><dd>高：成分、功效宣称、清真认证、进口备案都要核，马来市场尤其严。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 达人分销为主；素颜实测、成分讲解型内容。</dd></div><div><dt>验证实验</dt><dd>只选有完整资质与授权的品牌小单测，佣金给足达人，7 天看退货咨询率再放大。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content lowreturn"><span class="cat-art"><img src="assets/a81.webp" srcset="assets/a81.webp 590w, assets/a82.webp 880w, assets/a83.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">5</span>运动户外<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球健身与户外人群扩大，东南亚跑步、骑行、露营热度上升。</dd></div><div><dt>毛利空间</dt><dd>中高：配件类（护具、水壶、收纳）轻小好运，服饰鞋类尺码退货拉低净利。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中：配件低，鞋服高。</dd></div><div><dt>合规门槛</dt><dd>低中：普通配件低门槛，宣称医疗/矫正功效要避开。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 场景演示 + Amazon 欧美配件；打法是实测对比。</dd></div><div><dt>验证实验</dt><dd>先测配件不测鞋服：3 个场景视频测加购，退货率超预期立即砍。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="lowgate"><span class="cat-art"><img src="assets/a84.webp" srcset="assets/a84.webp 590w, assets/a85.webp 880w, assets/a86.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">6</span>3C 配件<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球手机周边刚需，东南亚换机与配件消费活跃，更新换代快。</dd></div><div><dt>毛利空间</dt><dd>中：走量型，靠款式与套装组合；带电产品售后成本高。</dd></div><div><dt>竞争·退货</dt><dd>竞争极高、退货中：型号不兼容、质量问题是主因。</dd></div><div><dt>合规门槛</dt><dd>中：普通壳膜线低门槛；充电宝/电池类涉及运输与认证，慎入。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 货架 + TikTok Shop 演示；型号适配写清是关键。</dd></div><div><dt>验证实验</dt><dd>选 2 个热门机型配件小单测，7 天看退货原因分布，兼容问题多就停。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a45.webp" srcset="assets/a45.webp 590w, assets/a46.webp 880w, assets/a47.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">7</span>时尚配饰<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球快时尚配饰需求大，东南亚年轻人群爱尝鲜、客单低但频次高。</dd></div><div><dt>毛利空间</dt><dd>中高：轻小件、成本低、溢价靠款式；库存过季贬值快。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货中：色差与质感预期差为主。</dd></div><div><dt>合规门槛</dt><dd>低：避开仿大牌设计与侵权图案，其余门槛低。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 穿搭内容 + Shopee；上新速度就是竞争力。</dd></div><div><dt>验证实验</dt><dd>小批量多款测款，一周只留点击加购前 20% 款式，其余清仓不补。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="lowreturn lowgate"><span class="cat-art"><img src="assets/a87.webp" srcset="assets/a87.webp 590w, assets/a88.webp 880w, assets/a89.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">8</span>办公文具<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球学生与办公人群稳定，东南亚开学季与考试季有峰值；手账文具在年轻人群走红。</dd></div><div><dt>毛利空间</dt><dd>中：单价低靠组合与套装，设计款可溢价。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低：规格清楚基本不退。</dd></div><div><dt>合规门槛</dt><dd>低：普通文具门槛低，儿童用品注意安全宣称。</dd></div><div><dt>平台打法</dt><dd>Shopee / TikTok Shop 开箱与手账内容；套装化提客单。</dd></div><div><dt>验证实验</dt><dd>赶开学季前 3 周上架套装测款，看收藏与加购决定备货量。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="lowreturn"><span class="cat-art"><img src="assets/a36.webp" srcset="assets/a36.webp 590w, assets/a37.webp 880w, assets/a38.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">9</span>汽车用品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球车主基数大，马来西亚汽车保有率高，车载收纳、清洁、配件需求稳。</dd></div><div><dt>毛利空间</dt><dd>中高：功能型配件溢价好，客单高于普通百货。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低中：车型适配问题是主要退货因。</dd></div><div><dt>合规门槛</dt><dd>低中：普通配件低；涉及安全（座椅、灯光改装）与电子类要核法规。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 货架搜索 + TikTok Shop 实车演示。</dd></div><div><dt>验证实验</dt><dd>选通用型不挑车型的 3 件测，详情页标注适配范围，7 天看咨询问题再扩。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags=""><span class="cat-art"><img src="assets/a90.webp" srcset="assets/a90.webp 590w, assets/a91.webp 880w, assets/a92.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">10</span>母婴用品<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球母婴刚需、复购强，东南亚出生人口基数大；但信任门槛最高。</dd></div><div><dt>毛利空间</dt><dd>中高：品牌溢价大，白牌难建立信任。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中：安全顾虑导致的咨询与退货多。</dd></div><div><dt>合规门槛</dt><dd>高：奶粉、食品、贴身用品的进口、认证与宣称都严，平台审核重。</dd></div><div><dt>平台打法</dt><dd>Shopee / Lazada 品牌店为主；内容以真实宝妈测评建立信任。</dd></div><div><dt>验证实验</dt><dd>没有品牌授权与完整资质不要碰食品贴身类；先从非贴身用品小单验证。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a93.webp" srcset="assets/a93.webp 590w, assets/a94.webp 880w, assets/a95.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">11</span>节日礼品<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球节日节点明确：开斋节、圣诞、情人节、母亲节，东南亚开斋节是全年大促。</dd></div><div><dt>毛利空间</dt><dd>中高：礼盒组合溢价好，但过节即贬值，库存风险集中。</dd></div><div><dt>竞争·退货</dt><dd>竞争季节性爆发、退货低：时效延误是差评主因。</dd></div><div><dt>合规门槛</dt><dd>低中：食品礼盒涉及清真与保质期，普通礼品低门槛。</dd></div><div><dt>平台打法</dt><dd>TikTok Shop 节前内容种草 + Shopee 大促；提前 4–6 周布局。</dd></div><div><dt>验证实验</dt><dd>节前小单测款、节中只补已验证款，节后一周清仓止损，绝不压过季库存。</dd></div></dl></article>
+<article class="cat-card" data-cat-tags=""><span class="cat-art"><img src="assets/a96.webp" srcset="assets/a96.webp 590w, assets/a97.webp 880w, assets/a98.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">12</span>清真相关用品<span class="cat-tier low">谨慎测</span><i class="tk-grade a">A 官方框架</i></h5><dl><div><dt>需求</dt><dd>马来西亚与印尼穆斯林人口占比高，清真食品、个护、服饰（Hijab 等）需求真实且忠诚度高；全球清真市场持续扩大。</dd></div><div><dt>毛利空间</dt><dd>中高：认证背书带来溢价与复购，无认证只能做普通用品价。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货低中：信任建立后复购稳。</dd></div><div><dt>合规门槛</dt><dd>高：宣称清真必须有有效认证（如 JAKIM 认可体系），无证宣称违规且伤信任。</dd></div><div><dt>平台打法</dt><dd>Shopee / TikTok Shop 本地化运营；内容尊重宗教习俗、马来语沟通。</dd></div><div><dt>验证实验</dt><dd>先核认证链条再选品：无认证只卖无宣称的普通用品，有认证再做清真专区小单测。</dd></div></dl></article>
+          <article class="cat-card" data-cat-tags="content"><span class="cat-art"><img src="assets/a99.webp" srcset="assets/a99.webp 590w, assets/a100.webp 880w, assets/a101.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">13</span>食品饮料<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球刚需复购强，东南亚零食饮料消费旺。</dd></div><div><dt>毛利空间</dt><dd>中：品牌与口味溢价，保质期损耗吃利润。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低，破损与临期是主因。</dd></div><div><dt>合规门槛</dt><dd>高：进口、清真、标签、保质期全要核。</dd></div><div><dt>平台打法</dt><dd>Shopee 复购 + TikTok 试吃内容。</dd></div><div><dt>验证实验</dt><dd>资质齐全才小单测，周转天数先算清。</dd></div></dl></article>
+          <article class="cat-card" data-cat-tags="lowreturn"><span class="cat-art"><img src="assets/a78.webp" srcset="assets/a78.webp 590w, assets/a79.webp 880w, assets/a80.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">14</span>健康器械<span class="cat-tier low">谨慎测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>老龄化与健康意识推动，全球增长。</dd></div><div><dt>毛利空间</dt><dd>中高：功能溢价，售后成本高。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中，效果预期差为主。</dd></div><div><dt>合规门槛</dt><dd>高：医疗宣称与认证严，普通按摩放松类相对低。</dd></div><div><dt>平台打法</dt><dd>Amazon/Shopee 货架 + 实测内容。</dd></div><div><dt>验证实验</dt><dd>只碰无医疗宣称的放松类小单测。</dd></div></dl></article>
+          <article class="cat-card" data-cat-tags="lowgate"><span class="cat-art"><img src="assets/a72.webp" srcset="assets/a72.webp 590w, assets/a73.webp 880w, assets/a74.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">15</span>二手翻新品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>全球二手市场扩大，价格敏感人群增长。</dd></div><div><dt>毛利空间</dt><dd>中：靠验货与周转，不靠暴利。</dd></div><div><dt>竞争·退货</dt><dd>竞争中、退货中，成色描述要准。</dd></div><div><dt>合规门槛</dt><dd>低中：来源合法、非仿牌、电池运输注意。</dd></div><div><dt>平台打法</dt><dd>eBay/闲鱼/本地平台，验货报告提信任。</dd></div><div><dt>验证实验</dt><dd>单品类小批收，30 天周转线止损。</dd></div></dl></article>
+          <article class="cat-card" data-cat-tags="content lowreturn lowgate"><span class="cat-art"><img src="assets/a102.webp" srcset="assets/a102.webp 590w, assets/a103.webp 880w, assets/a104.webp 1180w" sizes="(max-width:680px) 64vw, (max-width:1180px) 36vw, 280px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /></span><h5><span class="cat-rank">16</span>数字虚拟品<span class="cat-tier mid">值得测</span><i class="tk-grade b">B 多源</i></h5><dl><div><dt>需求</dt><dd>模板、素材、课程全球需求，零物流。</dd></div><div><dt>毛利空间</dt><dd>高：边际成本近零，靠流量与上新。</dd></div><div><dt>竞争·退货</dt><dd>竞争高、退货低，侵权是红线。</dd></div><div><dt>合规门槛</dt><dd>低：原创或授权素材，税务按平台规则。</dd></div><div><dt>平台打法</dt><dd>Gumroad/Etsy(核资格)+社媒引流。</dd></div><div><dt>验证实验</dt><dd>1 个产品+一周引流看加购。</dd></div></dl></article>
         </div>
         <p class="cat-src">来源与口径：类目需求、竞争与退货为多源交叉的定性框架（B 级），合规与清真宣称以平台官方规则为准（A 级，见上方官方禁售清单）；核对日期 2026-12-26。每个类目在每个市场的佣金不同，定价前用上方测算器换上该类目佣金重算，单均利润为负就不上。</p>
       </div>
@@ -7319,7 +7318,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
 
 <!-- 吉祥物导览：逐站参观 -->
 <div class="tour-invite" id="tourInvite" hidden role="dialog" aria-label="导览邀请">
-  <div class="invite-art" id="inviteArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a16.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
+  <div class="invite-art" id="inviteArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a12.webp" srcset="assets/a12.webp 384w, assets/a18.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
   <div class="invite-body">
     <h2>欢迎来到云轩岛！☆</h2>
     <p>我是引路人敏桑，青绿汉服、桃花簪，提着灯、执着扇陪你逛。跟我一站站走完十五个房间，几分钟就摸清整座岛，还有完成徽章拿哦。</p>
@@ -7347,7 +7346,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   <div class="tour-block" id="tourBlock"></div>
   <div class="tour-ring" id="tourRing" aria-hidden="true"><span class="tour-sign" id="tourSign"></span></div>
   <div class="tour-guide" id="tourGuide">
-    <div class="guide-art" id="guideArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a16.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
+    <div class="guide-art" id="guideArt" aria-hidden="true"><span class="minsang-figure"><img class="ms-img" src="assets/a12.webp" srcset="assets/a12.webp 384w, assets/a18.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服、桃花玉簪、提灯执扇" /></span></div>
     <span class="guide-name">敏桑 · 引路人</span>
     <div class="ms-tags tour-tags" role="group" aria-label="敏桑导览小签：点签收起导览并直达">
       <button type="button" class="ms-tag" data-goto="islandMap" data-ms-end-tour aria-label="提灯引路：回岛屿地图">提灯引路</button>
@@ -7402,7 +7401,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
 
 <!-- ===== 专注小屋 ===== -->
 <div class="cabin" id="cabin" hidden role="dialog" aria-modal="true" aria-label="专注小屋">
-  <img class="cabin-bg" src="assets/a89.webp" srcset="assets/a90.webp 1408w" sizes="100vw" width="2816" height="1584" alt="" loading="lazy" fetchpriority="low" decoding="async" />
+  <img class="cabin-bg" src="assets/a105.webp" srcset="assets/a105.webp 800w, assets/a106.webp 1408w" sizes="100vw" width="2816" height="1584" alt="" loading="lazy" fetchpriority="low" decoding="async" />
   <div class="cabin-shade" aria-hidden="true"></div>
   <button type="button" class="cabin-close" id="cabinClose">离开小屋 ✕</button>
   <div class="cabin-ui">
@@ -8125,7 +8124,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
   /* 引路人敏桑：透明底全身人物，提灯执扇直接站在场景中（无画框） */
   function bannerCharSVG(){
     return '<span class="minsang-figure"><span class="ms-shadow" aria-hidden="true"></span>'
-      + '<img class="ms-img" src="assets/a16.webp" srcset="assets/a16.webp 384w, assets/a15.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服金线云纹、桃花玉簪、提着暖灯执着桃花扇，站在场景中" />'
+      + '<img class="ms-img" src="assets/a12.webp" srcset="assets/a12.webp 384w, assets/a18.webp 768w" sizes="(max-width:680px) 88px, 110px" width="1152" height="2304" loading="lazy" fetchpriority="low" decoding="async" alt="引路人敏桑全身：青绿交领汉服金线云纹、桃花玉簪、提着暖灯执着桃花扇，站在场景中" />'
       + '<span class="ms-glow" aria-hidden="true"></span></span>';
   }
 
@@ -16812,7 +16811,7 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
         finish();
       };
       img.onerror = finish;
-      img.src = "assets/a91.webp";
+      img.src = "assets/a107.webp";
     }
     document.querySelectorAll(".js-daily-report").forEach(function(b){
       b.addEventListener("click", makeReport);
@@ -17689,6 +17688,19 @@ body:not([data-view="home"]):not([data-view="all"]) #aiAsk{display:none!importan
     prefs.view = current; prefs.all = false; savePrefs();
     document.body.setAttribute("data-view", current);
     syncNav(); capsuleSync(current);
+    /* 切视图提速：屏内图片立刻高优先级加载，不与屏外卡片抢队 */
+    requestAnimationFrame(function(){
+      var n = 0;
+      for(var i = 0; i < document.images.length && n < 4; i++){
+        var im = document.images[i];
+        if(im.complete && im.naturalWidth > 0) continue;
+        var r = im.getBoundingClientRect();
+        if(r.width > 0 && r.top < window.innerHeight && r.bottom > 0){
+          im.loading = "eager"; try{ im.fetchPriority = "high"; }catch(e){}
+          n++;
+        }
+      }
+    });
     if(scrollMode === "top") window.scrollTo({top:0, behavior:"auto"});
     else if(scrollMode === "anchor"){
       if(VIEWS[current].anchor) scrollToId(VIEWS[current].anchor, true);
@@ -22272,9 +22284,10 @@ blindRender();
       return '<button type="button" class="fun-chip" data-soft-cat="'+c+'" aria-pressed="'+(cat===c)+'">'+c+"<small>"+n+"项</small></button>";
     }).join("");
     var list = TOOLS.map(function(t,i){ return {t:t,i:i}; }).filter(function(x){ return cat==="全部" || x.t[0]===cat; });
+    var FALLBACK = {"效率":"g01","创作":"e07","跨境电商":"e03","学习":"g11","AI":"g07","隐私":"e06","浏览器插件":"w16","免费服务":"g15"};
     grid.innerHTML = list.slice(0,limit).map(function(x){
       var t=x.t, code="t"+(x.i+1<10?"0":"")+(x.i+1);
-      return '<article class="global-card"><span class="g-art"><img src="assets/art/'+code+'.webp" srcset="assets/art/'+code+'-360.webp 360w, assets/art/'+code+'-590.webp 590w, assets/art/'+code+'.webp 1180w" sizes="(max-width:680px) 64vw, 330px" width="1180" height="880" alt="" loading="lazy" fetchpriority="low" decoding="async" /><i>'+esc(t[0])+'</i></span>'
+      return '<article class="global-card"><span class="g-art"><b class="g-art-name" aria-hidden="true">'+esc(t[1])+'</b><img src="assets/art/'+code+'.webp" srcset="assets/art/'+code+'-360.webp 360w, assets/art/'+code+'-590.webp 590w, assets/art/'+code+'.webp 1180w" sizes="(max-width:680px) 64vw, 330px" width="1180" height="880" alt="" loading="lazy" decoding="async" data-fallback="'+(FALLBACK[t[0]]||"g01")+'" /><i>'+esc(t[0])+'</i></span>'
         + '<h3>'+esc(t[1])+'</h3><p><b>用途：</b>'+esc(t[2])+'</p>'
         + '<p><b>免费额度：</b>'+esc(t[3])+'<br><b>国内可达：</b>'+esc(t[4])+' · <b>中文：</b>'+esc(t[5])+'<br><b>推荐指数：</b><span aria-label="'+t[6]+' 星">'+stars(t[6])+'</span></p>'
         + '<p><a href="'+t[7]+'" target="_blank" rel="noopener noreferrer">官方链接 ↗</a> <span style="color:var(--ink-3);font-size:12px">额度以官网为准 · 核对 2026-12-26</span></p></article>';
@@ -22576,8 +22589,24 @@ blindRender();
     var t = e.target;
     if(!t || t.tagName !== "IMG") return;
     if(t.classList.contains("banner-poster") || (t.parentElement && t.parentElement.classList.contains("isl-map"))) return;
+    /* 分区横幅有自己的小图→高清升级逻辑，不在这里换图 */
+    if(t.parentElement && t.parentElement.classList.contains("sec-visual")) return;
     var n = parseInt(t.getAttribute("data-retry") || "0", 10) || 0;
-    if(n < 1) retry(t);
+    if(n < 1){ retry(t); return; }
+    /* 重试还失败（多半是这张图还没同步到当前站点、或 404 被缓存）：
+       换一张早已上线、同类的配图顶上，绝不留破图图标和空白。
+       引路人小图失败则直接隐藏，不拿别的图冒充。 */
+    if(t.classList.contains("ms-img")){ t.style.display = "none"; return; }
+    if(!t.getAttribute("data-fb-done")){
+      t.setAttribute("data-fb-done", "1");
+      var fb = t.getAttribute("data-fallback") || "g01";
+      t.setAttribute("srcset", "assets/art/" + fb + "-590.webp 590w, assets/art/" + fb + ".webp 1180w");
+      t.setAttribute("src", "assets/art/" + fb + "-590.webp");
+      return;
+    }
+    /* 连兜底图也失败：藏起破图，露出卡片自带的名称占位 */
+    t.classList.add("img-dead");
+    if(t.parentElement) t.parentElement.classList.add("img-failed");
   }, true);
   document.querySelectorAll("img").forEach(function(img){
     if(img.complete && img.naturalWidth === 0 && img.getAttribute("src") &&
@@ -22588,5 +22617,106 @@ blindRender();
   });
 })();
 </script>
+<style>
+/* 全检修复：手机端回顶部避开右下敏桑浮图 */
+@media (max-width:680px){.to-top{left:16px;right:auto;}}
+</style>
+<style>
+/* 分区横幅：480 小图先出（eager 低优先级，隐藏视图也提前备好，切过去立刻有图），
+   高清图加载完再覆盖，画质不降；加载中不露 alt、不空白。 */
+.sec-visual{background:linear-gradient(100deg,#33565e,#7fa3a0 60%,#c8d8cf)}
+.sec-visual img{color:transparent;filter:blur(5px) saturate(1.05);transform:scale(1.05);transition:filter .5s ease,transform .5s ease}
+.sec-visual img.sv-full{filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){.sec-visual img{transition:none}}
+</style>
+<script>
+/* 分区横幅提速（不降画质）：小图已在 markup 里先行显示；
+   本脚本负责把高清图换上——切到该视图/临近视口时高优先级加载，
+   页面空闲时再低优先级逐张预取其余横幅。高清失败就保留小图，绝不空白。 */
+(function(){
+  var heroes=[].slice.call(document.querySelectorAll(".sec-visual img[data-full-src]"));
+  if(!heroes.length) return;
+  function upgrade(img,priority){
+    if(img.dataset.svState) return;
+    img.dataset.svState="loading";
+    var pre=new Image();
+    try{pre.fetchPriority=priority||"low";}catch(e){}
+    if(img.getAttribute("sizes")) pre.sizes=img.getAttribute("sizes");
+    pre.onload=function(){
+      img.dataset.svState="full";
+      if(img.dataset.fullSrcset) img.srcset=img.dataset.fullSrcset;
+      img.src=img.dataset.fullSrc;
+      img.classList.add("sv-full");
+      try{img.fetchPriority="auto";}catch(e){}
+    };
+    pre.onerror=function(){
+      if(img.dataset.svRetry){ img.dataset.svState="preview"; return; }
+      img.dataset.svRetry="1"; img.dataset.svState="";
+      var bust=function(u){return u.replace(/\?r=\d+$/,"")+"?r=2";};
+      if(img.dataset.fullSrcset)
+        img.dataset.fullSrcset=img.dataset.fullSrcset.split(",").map(function(p){
+          var b=p.trim().split(/\s+/); b[0]=bust(b[0]); return b.join(" ");
+        }).join(", ");
+      img.dataset.fullSrc=bust(img.dataset.fullSrc);
+      upgrade(img,priority);
+    };
+    if(img.dataset.fullSrcset) pre.srcset=img.dataset.fullSrcset;
+    pre.src=img.dataset.fullSrc;
+  }
+  heroes.forEach(function(img){
+    img.addEventListener("error",function(){
+      if(!img.classList.contains("sv-full")) upgrade(img,"high");
+    });
+    if(img.complete && img.naturalWidth===0) upgrade(img,"high");
+  });
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ upgrade(en.target,"high"); io.unobserve(en.target);} });
+    },{rootMargin:"1400px 0px"});
+    heroes.forEach(function(img){ io.observe(img); });
+  }
+  if("MutationObserver" in window){
+    new MutationObserver(function(){
+      heroes.forEach(function(img){ if(img.offsetParent) upgrade(img,"high"); });
+    }).observe(document.body,{attributes:true,attributeFilter:["data-view"]});
+  }
+  function idlePrefetch(){
+    var c=navigator.connection||{};
+    if(c.saveData || /^(slow-)?2g$/.test(c.effectiveType||"")) return;
+    var queue=heroes.filter(function(img){ return !img.dataset.svState; });
+    (function next(){
+      var img=queue.shift(); if(!img) return;
+      if(img.dataset.svState){ next(); return; }
+      upgrade(img,"low");
+      if("requestIdleCallback" in window) requestIdleCallback(next,{timeout:3000});
+      else setTimeout(next,500);
+    })();
+  }
+  if(document.readyState==="complete") setTimeout(idlePrefetch,800);
+  else window.addEventListener("load",function(){ setTimeout(idlePrefetch,800); });
+})();
+</script>
+<style>
+/* 卡片不再被同排高卡拉长：每日资讯改瀑布流（短卡下面自动补下一张，
+   英语每日一句不再空出长长一段），娱乐更新仍通栏；
+   其余长短不一的卡片网格按内容收高，不在卡内留空白。 */
+.daily-grid{display:block;columns:4;column-gap:16px}
+.daily-card{break-inside:avoid;margin:0 0 16px;content-visibility:visible}
+.daily-card.ent{column-span:all}
+@media (max-width:1180px){.daily-grid{columns:2}}
+@media (max-width:680px){.daily-grid{columns:1;column-gap:0}.daily-card{margin-bottom:14px}}
+.learn-grid,.lt-grid,.deep-grid,.ailib-grid,.global-grid,.cat-grid,.zone-grid,
+.os-lib-grid,.tk-grid,.deep-review-grid,.manual-grid,.life-grid,.pl-grid,
+.polish-grid,.updates-grid,.home-panels,.money-grid,.route-grid,.chal-grid,
+.classic-grid,.hot-grid,.rec-grid,.anime-grid,.collect-grid,.ent-list{align-items:start}
+/* 卡片封面兜底：图没到位时先露工具名（不空白），图到自然覆盖；
+   连兜底图都失败时藏起破图，只留名称占位，绝不露破图图标。 */
+.g-art-name{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:12px 16px 30px;text-align:center;font-family:var(--font-title);font-size:24px;
+  font-weight:400;color:#14555a;background:linear-gradient(120deg,#dcebe2,#eef4ec 60%,#d8e6dc)}
+.g-art img{position:relative;z-index:1;color:transparent}
+.g-art i{z-index:2}
+.img-failed img,.img-dead{display:none}
+</style>
 </body>
 </html>
